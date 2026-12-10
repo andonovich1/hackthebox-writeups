@@ -16,5 +16,6 @@ This repository contains my write-ups for Hack The Box machines. The purpose of 
 | Nibbles | ✅ Completed |
 | Blue | ✅ Completed |
 | Lame | ✅ Completed |
+| Jerry | ✅ Completed |
 
 More write-ups will be added over time.
