@@ -97,11 +97,11 @@ In the Tomcat Manager page, I used the WAR deployment section, selected `cmd.war
 
 After deployment, Tomcat listed the new application under the context path:
 
-![/cmd in Applications](Images/Image6.png)
-
 ```text
 /cmd
 ```
+
+![/cmd in Applications](Images/Image6.png)
 
 The JSP command interface was then available at:
 
