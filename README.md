@@ -9,12 +9,12 @@ This repository contains my write-ups for Hack The Box machines. The purpose of 
 | Nimbus | ✅ Write-up available |
 | Silentium | ✅ Write-up available |
 | Enigma | ✅ Write-up available |
+| Blue | ✅ Write-up available |
 | Reactor | ✅ Completed |
 | Connected | ✅ Completed |
 | CCTV | ✅ Completed |
 | Kobold | ✅ Completed |
 | Nibbles | ✅ Completed |
-| Blue | ✅ Completed |
 | Lame | ✅ Completed |
 | Jerry | ✅ Completed |
 
