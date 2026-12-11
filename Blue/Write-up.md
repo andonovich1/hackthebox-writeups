@@ -1,5 +1,3 @@
-# Blue Write-up
-
 ## Initial Enumeration
 
 We begin by identifying the exposed attack surface with a full TCP port scan. This establishes which services are reachable before focusing on individual protocols.
