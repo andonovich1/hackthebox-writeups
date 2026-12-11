@@ -1,5 +1,3 @@
-# Jerry - Hack The Box
-
 ## 1. Initial Port Enumeration
 
 I began with a full TCP port scan to identify the services exposed by the target:
