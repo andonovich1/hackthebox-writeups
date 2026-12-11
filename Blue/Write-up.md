@@ -37,7 +37,7 @@ The SMB security scripts also reported that message signing was not required. Th
 
 Given the Windows 7 SP1 version and exposed SMB service, **MS17-010 (EternalBlue)** was an important vulnerability to investigate. Version information alone is not definitive proof that the system is unpatched, so the vulnerability still needed to be verified.
 
-> **Insert screenshot:** Nmap full-port scan and service enumeration
+![NMAP Enumeration](Images/Image1.png)
 
 ---
 
@@ -139,7 +139,7 @@ set LHOST tun0
 
 The module's default remote port and payload listener port were suitable for this test, so no additional changes were required.
 
-> **Insert screenshot:** Metasploit module configuration
+![Metasploit Module Configuration](Images/Image2.png)
 
 ### Exploitation
 
@@ -199,7 +199,7 @@ nt authority\system
 
 The session was therefore running as **NT AUTHORITY\SYSTEM**, the highest-privileged local security context on a standard Windows installation. No separate local privilege-escalation step was necessary: successful EternalBlue exploitation had already provided SYSTEM-level access.
 
-> **Insert screenshot:** Meterpreter `getuid` and Windows `whoami` output
+![Meterpreter getuid and shell whoami output](Images/Image3.png)
 
 ---
 
@@ -230,7 +230,7 @@ type C:\Users\Administrator\Desktop\root.txt
 
 Both flags were successfully retrieved, completing the machine.
 
-> **Insert screenshot:** User and root flag locations
+![User and Root Flag Locations](Images/Image4.png)
 
 ---
 
