@@ -1,5 +1,3 @@
-# Lame - Hack The Box
-
 ## 1. Initial Enumeration
 
 I wanted to keep the reconnaissance and exploitation workflow organized inside Metasploit, so I first initialized its database and launched the console:
