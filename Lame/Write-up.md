@@ -19,7 +19,7 @@ I verified that the database connection was active and then used `db_nmap` to sc
 
 ```text
 db_status
-db_nmap 10.129.1.95 -p- --min-rate 5000
+db_nmap <TARGET_IP> -p- --min-rate 5000
 ```
 
 The database was connected through PostgreSQL, and the scan identified five open TCP ports:
@@ -47,7 +47,7 @@ The port scan identifies where services are listening, but it does not yet tell 
 I ran a targeted scan against the five open ports:
 
 ```text
-db_nmap 10.129.1.95 -p21,22,139,445,3632 -sV -sC
+db_nmap <TARGET_IP> -p21,22,139,445,3632 -sV -sC
 ```
 ![NMAP Enumeration](Images/Image1.png)
 
@@ -89,7 +89,7 @@ I investigated this lead, but it did not provide a working route into this targe
 The scan did confirm that anonymous FTP authentication was accepted, so I tested it manually rather than relying only on the NSE result:
 
 ```bash
-ftp anonymous@10.129.1.95
+ftp anonymous@<TARGET_IP>
 ```
 
 The server accepted the login:
@@ -157,7 +157,7 @@ show options
 For this target, I configured the remote host and the local callback interface:
 
 ```text
-set RHOSTS 10.129.1.95
+set RHOSTS <TARGET_IP>
 set LHOST tun0
 ```
 
