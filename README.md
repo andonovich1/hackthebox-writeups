@@ -12,6 +12,7 @@ This repository contains my write-ups for Hack The Box machines. The purpose of 
 | Blue | ✅ Write-up available |
 | Lame | ✅ Write-up available |
 | Jerry | ✅ Write-up available |
+| Legacy | ✅ Write-up available |
 | Reactor | ✅ Completed |
 | Connected | ✅ Completed |
 | CCTV | ✅ Completed |
