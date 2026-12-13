@@ -18,5 +18,6 @@ This repository contains my write-ups for Hack The Box machines. The purpose of 
 | CCTV | ✅ Completed |
 | Kobold | ✅ Completed |
 | Nibbles | ✅ Completed |
+| Optimum | ✅ Completed |
 
 More write-ups will be added over time.
