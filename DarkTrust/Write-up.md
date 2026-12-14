@@ -96,7 +96,7 @@ The script retained the `--cmd` command-line option and the `X-Cmd` header, but 
 I used it to retrieve the WinSCP configuration file and redirected the verbose output to a local text file:
 
 ```bash
-python3 nemesiisreadonly.py --target https://<TARGET_IP> --insecure --cmd "C:\Program Files\WinSCP\WinSCP.ini" --verbose > output.txt
+python3 nemesiisreadonly.py --target https://<TARGET_IP> --insecure --cmd "C:\Program Files\WinSCP\WinSCP.ini" --verbose > winscp.ini
 ```
 
 Reviewing the output revealed a saved WinSCP session for Sarah:
