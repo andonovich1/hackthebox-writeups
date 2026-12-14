@@ -63,6 +63,10 @@ The original PoC was designed to confirm the issue by returning a marker. For th
 
 I saved this modified version as `nemesiis.py`.
 
+**Custom script:** [nemesiis.py](tools/nemesiis.py)
+
+I modified the original NemesIIS PoC by dinosn to add command-execution functionality. This allowed me to execute commands on the target and verify the initial access context.
+
 I tested command execution with:
 
 ```bash
@@ -83,7 +87,11 @@ The command-execution modification was useful for proving access, but during tes
 
 I saved this variant as `nemesiisreadonly.py`.
 
-One detail is worth explaining: the script retained the `--cmd` command-line option and the `X-Cmd` header, but in this modified version the header value was interpreted as a **file path**, not a command to execute. The injected code read that file and returned its contents in the HTTP response. This made the variant useful for reading configuration files, even though it no longer provided command execution.
+**Custom script:** [nemesiisreadonly.py](tools/nemesiisreadonly.py)
+
+Since command execution was unreliable, I developed this alternative version to read files from the target system.
+
+The script retained the `--cmd` command-line option and the `X-Cmd` header, but in this modified version the header value was interpreted as a **file path**, not a command to execute. The injected code read that file and returned its contents in the HTTP response. This made the variant useful for reading configuration files, even though it no longer provided command execution.
 
 I used it to retrieve the WinSCP configuration file and redirected the verbose output to a local text file:
 
