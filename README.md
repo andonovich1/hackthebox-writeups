@@ -20,5 +20,6 @@ This repository contains my write-ups for Hack The Box machines. The purpose of 
 | Kobold | ✅ Completed |
 | Nibbles | ✅ Completed |
 | Optimum | ✅ Completed |
+| Netmon | ✅ Completed |
 
 More write-ups will be added over time.
