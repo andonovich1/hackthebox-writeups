@@ -1,5 +1,3 @@
-# Devel — Hack The Box
-
 ### Attack Path Summary
 
 1. Enumerate the target and identify FTP (21) and IIS (80).
