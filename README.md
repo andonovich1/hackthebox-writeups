@@ -14,6 +14,8 @@ This repository contains my write-ups for Hack The Box machines. The purpose of 
 | Lame | ✅ Write-up available |
 | Jerry | ✅ Write-up available |
 | Legacy | ✅ Write-up available |
+| Devel | ✅ Write-up available |
+| Bashed | ✅ Write-up available |
 | Reactor | ✅ Completed |
 | Connected | ✅ Completed |
 | CCTV | ✅ Completed |
