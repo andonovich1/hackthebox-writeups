@@ -263,19 +263,6 @@ It was located at:
 
 ---
 
-## Attack Path Summary
-
-| Stage | Finding or action | Result |
-|---|---|---|
-| Enumeration | Nmap identified HTTP | Port 80 open |
-| Web discovery | Gobuster found `/dev` | Exposed development directory |
-| Initial foothold | Accessed `phpbash.php` | Command execution as `www-data` |
-| User pivot | `sudo -l` | Passwordless commands as `scriptmanager` |
-| Local enumeration | Found writable `/scripts` | Identified `test.py` |
-| Privilege-escalation clue | Root-owned `test.txt` was produced by the script | Indication of privileged scheduled execution |
-| Script replacement | Replaced `test.py` with a reverse shell | Callback triggered by privileged task |
-| Final access | Checked `whoami` in callback shell | `root` |
-
 ## Key Takeaways
 
 - **Enumerate web directories thoroughly.** The `/dev` directory exposed a development tool that provided immediate command execution.
@@ -289,4 +276,3 @@ It was located at:
 
 - The target IP and attacker IP are assigned for each HTB session. Replace `<TARGET_IP>` and `<ATTACKER_IP>` with the addresses for your own instance.
 - This write-up documents the route used in my session: exposed phpBash, sudo access as `scriptmanager`, and replacement of a script in `/scripts` that was executed by a privileged scheduled task.
-- [Hack The Box — Bashed](https://www.hackthebox.com/machines/bashed)
